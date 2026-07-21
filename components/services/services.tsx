@@ -8,14 +8,14 @@ import { PageHeader } from "../site";
 
 
 const services = [
-  { img: '/service-1.jpg', icon: HandHeart, title: "Companionship", body: "A friendly, familiar presence  conversation, hobbies, and the small moments that keep life connected.", bullets: ["Regular visits", "Shared interests & hobbies", "Reduces isolation"] },
-  { img: '/service-1.jpg', icon: ShoppingBag, title: "Shopping & Errands", body: "Groceries, prescriptions, post office runs  practical help that keeps daily life moving.", bullets: ["Weekly shops", "Prescription pickup", "Personal errands"] },
-  { img: '/service-1.jpg', icon: Users2, title: "Community Outings", body: "Trips out to cafés, groups, appointments or events  staying part of the community that matters to you.", bullets: ["Cafés & groups", "Local events", "Safe transport support"] },
-  { img: '/service-1.jpg',icon: UtensilsCrossed, title: "Meal Preparation", body: "Nutritious, familiar meals cooked at home to taste, to routine, to preference.", bullets: ["Home-cooked meals", "Dietary preferences", "Batch cooking"] },
-  { img: '/service-1.jpg',icon: BellRing, title: "Welfare Checks", body: "Regular check-ins for peace of mind confirming safety, wellbeing, and everything's as it should be.", bullets: ["Scheduled visits", "Family updates", "Early flagging of concerns"] },
-  { img: '/service-1.jpg', icon: HomeIcon, title: "Domestic Support", body: "Light housekeeping, laundry, tidying keeping the home comfortable and easy to live in.", bullets: ["Light cleaning", "Laundry & linen", "General tidying"] },
-  { img: '/service-1.jpg', icon: Stethoscope, title: "Hospital & GP Escorts", body: "Escorted support to and from appointments  with a familiar face there start to finish.", bullets: ["Door-to-door support", "Waiting-room company", "Note-taking if helpful"] },
-  { img: '/service-1.jpg', icon: Coffee, title: "Respite & Sitting", body: "A trusted hand when family carers need a break an hour, an afternoon, or longer.", bullets: ["Flexible scheduling", "Short or extended", "Family caregiver relief"] },
+  { img: '/companionship.jpg', icon: HandHeart, title: "Companionship", body: "A friendly, familiar presence  conversation, hobbies, and the small moments that keep life connected.", bullets: ["Regular visits", "Shared interests & hobbies", "Reduces isolation"] },
+  { img: '/shopping-and-errands.jpg', icon: ShoppingBag, title: "Shopping & Errands", body: "Groceries, prescriptions, post office runs  practical help that keeps daily life moving.", bullets: ["Weekly shops", "Prescription pickup", "Personal errands"] },
+  { img: '/community-outings.jpg', icon: Users2, title: "Community Outings", body: "Trips out to cafés, groups, appointments or events  staying part of the community that matters to you.", bullets: ["Cafés & groups", "Local events", "Safe transport support"] },
+  { img: '/meal-preparation.jpg',icon: UtensilsCrossed, title: "Meal Preparation", body: "Nutritious, familiar meals cooked at home to taste, to routine, to preference.", bullets: ["Home-cooked meals", "Dietary preferences", "Batch cooking"] },
+  { img: '/welfare-checks.jpg',icon: BellRing, title: "Welfare Checks", body: "Regular check-ins for peace of mind confirming safety, wellbeing, and everything's as it should be.", bullets: ["Scheduled visits", "Family updates", "Early flagging of concerns"] },
+  { img: '/domestic-support.jpg', icon: HomeIcon, title: "Domestic Support", body: "Light housekeeping, laundry, tidying keeping the home comfortable and easy to live in.", bullets: ["Light cleaning", "Laundry & linen", "General tidying"] },
+  { img: '/hospital-and-gp-escorts.jpg', icon: Stethoscope, title: "Hospital & GP Escorts", body: "Escorted support to and from appointments  with a familiar face there start to finish.", bullets: ["Door-to-door support", "Waiting-room company", "Note-taking if helpful"] },
+  { img: '/respite-and-sittings.jpg', icon: Coffee, title: "Respite & Sitting", body: "A trusted hand when family carers need a break an hour, an afternoon, or longer.", bullets: ["Flexible scheduling", "Short or extended", "Family caregiver relief"] },
 ];
 
 export default function Services() {

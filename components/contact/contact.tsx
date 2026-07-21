@@ -4,6 +4,8 @@ import { PageHeader, LeafDecor, useReveal, services } from "../site";
 import { useState } from "react";
 import { z } from "zod";
 import { Phone, Mail, MapPin, Send, Check, User, MapPinned } from "lucide-react";
+import ContactForm from "./contact-form";
+
 
 
 
@@ -97,63 +99,7 @@ export default function ContactPage() {
           </aside>
 
           {/* Form column */}
-          <div data-reveal className="relative rounded-[2rem] bg-card ring-1 ring-border p-8 md:p-10 shadow-(--shadow-soft) overflow-hidden">
-            <LeafDecor side="left" />
-            <div className="relative">
-              <p className="text-xs uppercase tracking-[0.25em] text-secondary font-semibold">Send a message</p>
-              <h2 className="mt-3 font-display text-3xl md:text-4xl text-primary leading-tight">Enquiry form</h2>
-              <p className="mt-3 text-sm text-muted-foreground">All fields are required. We'll never share your details.</p>
-
-              {sent ? (
-                <div className="mt-8 rounded-2xl bg-secondary/15 ring-1 ring-secondary/40 p-6 flex gap-4 items-start">
-                  <div className="h-10 w-10 rounded-full bg-secondary text-secondary-foreground grid place-items-center shrink-0">
-                    <Check className="h-5 w-5" strokeWidth={3} />
-                  </div>
-                  <div>
-                    <div className="font-display text-xl text-primary">Thank you — we've received your message.</div>
-                    <p className="mt-1 text-sm text-foreground/70">A member of our team will be in touch shortly. If your request is urgent please call 07379 905269.</p>
-                    <button type="button" onClick={() => setSent(false)} className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">Send another message</button>
-                  </div>
-                </div>
-              ) : (
-                <form onSubmit={submit} noValidate className="mt-8 grid sm:grid-cols-2 gap-5">
-                  <Field label="Full name" error={errors.name} icon={<User className="h-4 w-4" />}>
-                    <input value={form.name} onChange={update("name")} className={inputCls} placeholder="Jane Doe" />
-                  </Field>
-                  <Field label="Email address" error={errors.email} icon={<Mail className="h-4 w-4" />}>
-                    <input type="email" value={form.email} onChange={update("email")} className={inputCls} placeholder="jane@example.com" />
-                  </Field>
-                  <Field label="Phone number" error={errors.phone} icon={<Phone className="h-4 w-4" />}>
-                    <input type="tel" value={form.phone} onChange={update("phone")} className={inputCls} placeholder="07000 000000" />
-                  </Field>
-                  <Field label="Your location / postcode" error={errors.location} icon={<MapPinned className="h-4 w-4" />}>
-                    <input value={form.location} onChange={update("location")} className={inputCls} placeholder="Biggleswade, SG18" />
-                  </Field>
-                  <div className="sm:col-span-2">
-                    <Field label="I am enquiring about..." error={errors.service}>
-                      <select value={form.service} onChange={update("service")} className={inputCls}>
-                        <option value="">Please select a service</option>
-                        {services.map((s) => <option key={s.title} value={s.title}>{s.title}</option>)}
-                        <option value="Other / General enquiry">Other / General enquiry</option>
-                      </select>
-                    </Field>
-                  </div>
-                  <div className="sm:col-span-2">
-                    <Field label="Your message" error={errors.message}>
-                      <textarea value={form.message} onChange={update("message")} rows={5} className={inputCls} placeholder="Tell us about the support you're looking for..." />
-                    </Field>
-                  </div>
-                  <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-                    <p className="text-xs text-muted-foreground max-w-xs">By submitting you agree to be contacted regarding your enquiry.</p>
-                    <button type="submit" className="group inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 font-medium shadow-(--shadow-soft) hover:bg-primary/90 transition">
-                      Send message
-                      <Send className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
-                    </button>
-                  </div>
-                </form>
-              )}
-            </div>
-          </div>
+         <ContactForm/>
         </div>
       </section>
     </div>
