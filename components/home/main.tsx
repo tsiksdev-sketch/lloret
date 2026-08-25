@@ -22,7 +22,7 @@ const services = [{ src: "/service-1.jpg" }, { src: "/service-2.jpg" }, { src: "
 
 const reels = [
   {
-    img: "/home-1.2.png",
+    img: "/care-black-carer-white-man.jpg",
     icon: HandHeart,
     title: "Companionship",
     body: "Real company, real conversation the quiet difference of someone being there.",
@@ -33,14 +33,14 @@ const reels = [
     ],
   },
   {
-    img: "/home-2.2.png",
+    img: "/care-female-to-female.jpg",
     icon: Users2,
     title: "Appointment Escorts",
     body: "Hospital, GP, and community outings supported end to end.",
     details: ["Booking support guidance", "Safe, calm escorts", "Help before/after appointments"],
   },
   {
-    img: "/home-3.3.png",
+    img: "/care-male-to-male-support.jpg",
     icon: HomeIcon,
     title: "Domestic Support",
     body: "Meal prep, shopping, errands, and light home tasks that keep life running.",
@@ -323,7 +323,7 @@ export default function Home() {
 
             <div className="relative rounded-[2.5rem] overflow-hidden shadow-soft aspect-4/5 bg-card">
               <Image
-                src="/hero-2.png"
+                src="/care-shopping-wheelchair.jpg"
                 alt="Care support that feels warm and respectful"
                 className="h-full w-full object-cover"
                 width={1024}
